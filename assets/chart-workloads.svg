@@ -1,47 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 350" width="980" height="350" role="img" aria-label="Five Sizes of Cargo Workloads">
   <rect width="980" height="350" rx="14" fill="#0d1117" stroke="#30363d"/>
-  <text x="32" y="40" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700">The Five Sizes of Cargo (n = 1,722 Real Runs)</text>
+  <text x="32" y="40" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700">The Five Sizes of Cargo (n = 2,487 Real Runs)</text>
   <text x="32" y="62" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">Median vs. p90 Wall Time (left) and Average vs. Peak RAM Footprint (right)</text>
   <text x="278" y="88" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11" font-weight="700">WALL TIME (p50 solid / p90 faded)</text>
   <text x="688" y="88" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11" font-weight="700">PEAK RAM (avg / max MiB)</text>
   <text x="32" y="121" fill="#e6edf3" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Repo Automation (xtask)</text>
-  <text x="32" y="137" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 68 runs</text>
-  <rect x="278" y="112" width="8.4" height="18" rx="4" fill="#38bdf8" fill-opacity="0.28"/>
+  <text x="32" y="137" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 105 runs</text>
+  <rect x="278" y="112" width="10.5" height="18" rx="4" fill="#38bdf8" fill-opacity="0.28"/>
   <rect x="278" y="112" width="4.0" height="18" rx="4" fill="#38bdf8"/>
-  <text x="294.4" y="125" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">1.3s / 6.3s</text>
-  <rect x="688" y="112" width="8.6" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
-  <rect x="688" y="112" width="7.4" height="18" rx="4" fill="#a78bfa"/>
-  <text x="952" y="125" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">230 / 267</text>
+  <text x="296.5" y="125" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">1.3s / 8.0s</text>
+  <rect x="688" y="112" width="52.2" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
+  <rect x="688" y="112" width="8.7" height="18" rx="4" fill="#a78bfa"/>
+  <text x="952" y="125" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">271 / 1,617</text>
   <text x="32" y="167" fill="#e6edf3" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Formatting (cargo fmt)</text>
-  <text x="32" y="183" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 495 runs</text>
-  <rect x="278" y="158" width="6.1" height="18" rx="4" fill="#818cf8" fill-opacity="0.28"/>
+  <text x="32" y="183" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 704 runs</text>
+  <rect x="278" y="158" width="5.9" height="18" rx="4" fill="#818cf8" fill-opacity="0.28"/>
   <rect x="278" y="158" width="4.4" height="18" rx="4" fill="#818cf8"/>
-  <text x="292.1" y="171" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">3.4s / 4.6s</text>
-  <rect x="688" y="158" width="8.1" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
-  <rect x="688" y="158" width="4.4" height="18" rx="4" fill="#a78bfa"/>
-  <text x="952" y="171" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">137 / 251</text>
+  <text x="291.9" y="171" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">3.4s / 4.4s</text>
+  <rect x="688" y="158" width="8.2" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
+  <rect x="688" y="158" width="4.3" height="18" rx="4" fill="#a78bfa"/>
+  <text x="952" y="171" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">133 / 253</text>
   <text x="32" y="213" fill="#e6edf3" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Focused Dev (clippy/test/nextest)</text>
-  <text x="32" y="229" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 1016 runs</text>
-  <rect x="278" y="204" width="130.4" height="18" rx="4" fill="#f97316" fill-opacity="0.28"/>
-  <rect x="278" y="204" width="20.1" height="18" rx="4" fill="#f97316"/>
-  <text x="416.4" y="217" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">15.3s / 98.8s</text>
+  <text x="32" y="229" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 1457 runs</text>
+  <rect x="278" y="204" width="117.0" height="18" rx="4" fill="#f97316" fill-opacity="0.28"/>
+  <rect x="278" y="204" width="20.9" height="18" rx="4" fill="#f97316"/>
+  <text x="403.0" y="217" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">15.9s / 88.6s</text>
   <rect x="688" y="204" width="192.5" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
-  <rect x="688" y="204" width="53.5" height="18" rx="4" fill="#a78bfa"/>
-  <text x="952" y="217" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">1,658 / 5,967</text>
+  <rect x="688" y="204" width="50.9" height="18" rx="4" fill="#a78bfa"/>
+  <text x="952" y="217" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">1,578 / 5,967</text>
   <text x="32" y="259" fill="#e6edf3" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Full Verification (xtask wasm)</text>
-  <text x="32" y="275" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 96 runs</text>
-  <rect x="278" y="250" width="37.9" height="18" rx="4" fill="#eab308" fill-opacity="0.28"/>
-  <rect x="278" y="250" width="7.4" height="18" rx="4" fill="#eab308"/>
-  <text x="323.9" y="263" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">5.6s / 28.7s</text>
-  <rect x="688" y="250" width="34.5" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
-  <rect x="688" y="250" width="14.2" height="18" rx="4" fill="#a78bfa"/>
-  <text x="952" y="263" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">441 / 1,071</text>
+  <text x="32" y="275" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 107 runs</text>
+  <rect x="278" y="250" width="70.1" height="18" rx="4" fill="#eab308" fill-opacity="0.28"/>
+  <rect x="278" y="250" width="7.8" height="18" rx="4" fill="#eab308"/>
+  <text x="356.1" y="263" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">5.9s / 53.1s</text>
+  <rect x="688" y="250" width="50.2" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
+  <rect x="688" y="250" width="15.0" height="18" rx="4" fill="#a78bfa"/>
+  <text x="952" y="263" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">464 / 1,555</text>
   <text x="32" y="305" fill="#e6edf3" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Release Profiling (--release)</text>
-  <text x="32" y="321" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 47 runs</text>
-  <rect x="278" y="296" width="325.2" height="18" rx="4" fill="#ec4899" fill-opacity="0.28"/>
-  <rect x="278" y="296" width="215.9" height="18" rx="4" fill="#ec4899"/>
-  <text x="611.2" y="309" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">163.6s / 246.4s</text>
-  <rect x="688" y="296" width="194.6" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
-  <rect x="688" y="296" width="103.1" height="18" rx="4" fill="#a78bfa"/>
-  <text x="952" y="309" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">3,195 / 6,034</text>
+  <text x="32" y="321" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">n = 114 runs</text>
+  <rect x="278" y="296" width="374.0" height="18" rx="4" fill="#ec4899" fill-opacity="0.28"/>
+  <rect x="278" y="296" width="193.2" height="18" rx="4" fill="#ec4899"/>
+  <text x="660.0" y="309" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">146.4s / 283.3s</text>
+  <rect x="688" y="296" width="197.2" height="18" rx="4" fill="#a78bfa" fill-opacity="0.28"/>
+  <rect x="688" y="296" width="99.0" height="18" rx="4" fill="#a78bfa"/>
+  <text x="952" y="309" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">3,070 / 6,113</text>
 </svg>
